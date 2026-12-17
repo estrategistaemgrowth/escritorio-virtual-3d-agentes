@@ -7,7 +7,7 @@ os agentes fazem sozinhos, sem mostrar uma linha de código.
 
 ![Escritório virtual 3D](preview.png)
 
-**[Abrir a demonstração](https://estrategistaemgrowth-hub.github.io/escritorio-virtual-3d-agentes/)**
+**[Abrir a demonstração](https://estrategistaemgrowth.github.io/escritorio-virtual-3d-agentes/)**
 
 - Um arquivo HTML só, sem build e sem servidor (three.js pelo CDN)
 - Clique numa mesa para ver o que o agente faz, o que pode, o que não pode e onde roda
